@@ -88,6 +88,8 @@ Beyond just doing some basic summary visualizations, I can also go further and v
                         linecol="green",
                         printlegend=F,add=T)
 
+![](http://rpubs.com/milesdwilliams15/227803)
+
 Finally, I can show graphically topic correlations:
 
     #Visualize Topic Correlations:
