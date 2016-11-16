@@ -1,5 +1,3 @@
-Welcome to the Hello-World wiki!
-
 Here's what I'm doing to create a structural topic model (STM) of primary and general presidential debates:
 
     ## Structural Topic Model (STM) of Primary & General Presidential Debates (2000-2016)
